@@ -1,0 +1,35 @@
+import {
+  Bot,
+  Box,
+  Bug,
+  Camera,
+  Flame,
+  Gauge,
+  Layout,
+  Package,
+  Palette,
+  PersonStanding,
+  Save,
+  Sparkles,
+  Users,
+  Volume2,
+  type LucideIcon,
+} from "lucide-react"
+import type { ProblemIcon } from "@/data/schema"
+
+export const PROBLEM_ICONS: Record<ProblemIcon, LucideIcon> = {
+  palette: Palette,
+  gauge: Gauge,
+  person: PersonStanding,
+  flame: Flame,
+  box: Box,
+  camera: Camera,
+  bot: Bot,
+  bug: Bug,
+  sparkles: Sparkles,
+  layout: Layout,
+  volume: Volume2,
+  save: Save,
+  users: Users,
+  package: Package,
+}
